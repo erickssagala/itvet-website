@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import logo from '../assets/itvet-logo.webp';
+import logo from '../assets/itvet-logo.png';
 
 const navItems = [
   { label: 'Dashboard', path: '/', icon: 'bi-house-door' },
