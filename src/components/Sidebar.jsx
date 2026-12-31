@@ -4,7 +4,7 @@ import logo from '../assets/itvet-logo.png';
 
 const navItems = [
   { label: 'Dashboard', path: '/', icon: 'bi-house-door' },
-  { label: 'Departments', path: '/departments', icon: 'bi-layers', expandable: true },
+  { label: 'Departments', path: '/departments', icon: 'bi-layers' },
   { label: 'Solutions', path: '/solutions', icon: 'bi-grid' },
   { label: 'Resources', path: '/resources', icon: 'bi-book' },
   { label: 'About Us', path: '/about', icon: 'bi-info-circle' },
