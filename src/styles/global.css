@@ -1,0 +1,3 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--deep-teal:#00464b;--deep-teal-2:#003f45;--orange:#f04b0b;--ink:#092e3c;--muted:#344c5b;--line:#e5ebed;font-family:'Inter',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:'Inter',Arial,sans-serif}button,input,textarea{font:inherit}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(240,75,11,.35);outline-offset:2px}
