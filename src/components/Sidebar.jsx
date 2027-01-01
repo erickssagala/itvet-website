@@ -21,7 +21,7 @@ export default function Sidebar({ open, onClose }) {
           <i className={`bi ${item.icon}`} /><span>{item.label}</span>{item.expandable && <i className="bi bi-chevron-down nav-chevron" />}
         </NavLink>)}
       </nav>
-      <div className="sidebar-promo"><div className="promo-paw"><i className="bi bi-paw-fill" /></div><strong>Transforming<br />Animal Health<br />with Technology</strong><span className="promo-swoosh" /></div>
+      <div className="sidebar-promo"><div className="promo-paw"><i className="bi bi-paw-fill" /></div><strong>Transforming the<br />Animal Industry<br />with Technology</strong><span className="promo-swoosh" /></div>
     </aside>
   </>;
 }
