@@ -1,1 +1,63 @@
-.departments-page .page-intro{margin-bottom:28px}.page-intro{padding:24px 4px 18px}.eyebrow{display:inline-block;color:#e94a10;font-size:12px;font-weight:800;letter-spacing:1.5px;margin-bottom:10px}.page-intro h1{font-size:clamp(30px,3vw,43px);font-weight:800;letter-spacing:-1.5px;color:#06464c;margin:0 0 12px}.page-intro p{max-width:760px;color:#536a73;font-size:16px;line-height:1.7;margin:0 0 15px}.departments-page .department-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.departments-page .department-card{min-height:245px;padding:20px}.departments-page .department-card h3{font-size:18px}.departments-page .department-card p{font-size:14px}@media(max-width:700px){.departments-page .department-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.departments-page .department-card{min-height:225px;padding:14px 9px}.departments-page .department-card h3{font-size:14px}.departments-page .department-card p{font-size:11px}}@media(max-width:390px){.departments-page .department-grid{grid-template-columns:1fr}}
+.departments-page .page-intro {
+  margin-bottom: 28px;
+}
+.page-intro {
+  padding: 24px 4px 18px;
+}
+.eyebrow {
+  display: inline-block;
+  color: #e94a10;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+.page-intro h1 {
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: #06464c;
+  margin: 0 0 12px;
+}
+.page-intro p {
+  max-width: 760px;
+  color: #536a73;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 15px 0 15px 0;
+}
+.departments-page .department-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.departments-page .department-card {
+  min-height: 245px;
+  padding: 20px;
+}
+.departments-page .department-card h3 {
+  font-size: 18px;
+}
+.departments-page .department-card p {
+  font-size: 14px;
+}
+@media (max-width: 700px) {
+  .departments-page .department-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .departments-page .department-card {
+    min-height: 225px;
+    padding: 14px 9px;
+  }
+  .departments-page .department-card h3 {
+    font-size: 14px;
+  }
+  .departments-page .department-card p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 390px) {
+  .departments-page .department-grid {
+    grid-template-columns: 1fr;
+  }
+}
